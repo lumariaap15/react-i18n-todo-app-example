@@ -1,0 +1,6 @@
+{
+	"add": "Agregar tarea",
+	"new_item": "Nueva tarea",
+	"items_one": "{{count}} tarea",
+	"items_other": "{{count}} tareas"
+}

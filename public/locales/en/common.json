@@ -1,0 +1,6 @@
+{
+	"title": "Todo App",
+	"change_language": "Change language",
+	"welcome_male": "¡Welcome {{user}}!",
+	"welcome_female": "¡Welcome {{user}}!"
+}

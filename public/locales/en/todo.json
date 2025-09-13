@@ -1,0 +1,6 @@
+{
+  "add": "Add todo",
+  "new_item": "New task",
+  "items_one": "{{count}} task",
+  "items_other": "{{count}} tasks"
+}
