@@ -1,6 +1,42 @@
 {
-	"title": "Aplicación de Tareas",
-	"change_language": "Cambiar idioma",
-	"welcome_male": "¡Bienvenido {{user}}!",
-	"welcome_female": "¡Bienvenida {{user}}!"
+	"title": "App Avanzada de Tareas i18next",
+	"subtitle": "Demostrando Mejores Prácticas de React i18n",
+	"change_language": "🌐 Cambiar Idioma",
+	"current_language": "Actual: Español",
+	"user": {
+		"profile": "Perfil de Usuario",
+		"name_label": "Nombre",
+		"gender_label": "Género",
+		"male": "Masculino",
+		"female": "Femenino"
+	},
+	"welcome": "¡Bienvenido de nuevo, {{name}}! 👨‍💻",
+	"welcome_male": "¡Bienvenido de nuevo, {{name}}! 👨‍💻",
+	"welcome_female": "¡Bienvenida de nuevo, {{name}}! 👩‍💻",
+	"user_messages_unread_one": "¡Hola <1>{{name}}</1>, tienes {{count}} mensaje sin leer. <6>Ir al mensaje</6>.",
+	"user_messages_unread_other": "¡Hola <1>{{name}}</1>, tienes {{count}} mensajes sin leer. <6>Ir a mensajes</6>.",
+	"time": {
+		"now": "ahora",
+		"minutes_ago_one": "hace {{count}} minuto",
+		"minutes_ago_other": "hace {{count}} minutos",
+		"hours_ago_one": "hace {{count}} hora",
+		"hours_ago": "hace {{count}} horas",
+		"hours_ago_other": "hace {{count}} horas",
+		"days_ago_one": "hace {{count}} día",
+		"days_ago_other": "hace {{count}} días"
+	},
+	"actions": {
+		"save": "Guardar",
+		"cancel": "Cancelar",
+		"edit": "Editar",
+		"delete": "Eliminar",
+		"confirm": "Confirmar",
+		"close": "Cerrar"
+	},
+	"status": {
+		"loading": "Cargando...",
+		"error": "Algo salió mal",
+		"success": "¡Éxito!",
+		"no_data": "No hay datos disponibles"
+	}
 }

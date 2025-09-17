@@ -1,6 +1,41 @@
 {
-	"add": "Agregar tarea",
-	"new_item": "Nueva tarea",
+	"add": "➕ Agregar Tarea",
+	"new_item": "Nueva tarea increíble",
+	"placeholder": "¿Qué necesitas hacer?",
+	"empty_state": "Aún no hay tareas. ¡Agrega una arriba! 🎯",
+	"completed_state": "¡Todo terminado! ¡Excelente trabajo! 🎉",
+	"items_zero": "No hay tareas",
 	"items_one": "{{count}} tarea",
-	"items_other": "{{count}} tareas"
+	"items_other": "{{count}} tareas",
+	"completed_zero": "No hay tareas completadas",
+	"completed_one": "{{count}} tarea completada",
+	"completed_other": "{{count}} tareas completadas",
+	"priority": {
+		"high": "🔥 Alta Prioridad",
+		"medium": "⚡ Prioridad Media",
+		"low": "📝 Baja Prioridad"
+	},
+	"filters": {
+		"all": "Todas",
+		"active": "Activas",
+		"completed": "Completadas",
+		"by_priority": "Por Prioridad"
+	},
+	"actions": {
+		"mark_complete": "Marcar como completada",
+		"mark_incomplete": "Marcar como incompleta",
+		"edit": "Editar tarea",
+		"delete": "Eliminar tarea",
+		"clear_completed": "Limpiar completadas"
+	},
+	"stats": {
+		"productivity_today": "Hoy has completado {{completed}} de {{total}} tareas. ¡{{percentage}}% de productividad! 📊",
+		"streak": "🔥 ¡{{count}} día de racha!",
+		"streak_plural": "🔥 ¡{{count}} días de racha!"
+	},
+	"validation": {
+		"required": "El texto de la tarea es requerido",
+		"min_length": "La tarea debe tener al menos {{min}} caracteres",
+		"max_length": "La tarea no puede exceder {{max}} caracteres"
+	}
 }

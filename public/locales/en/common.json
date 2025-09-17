@@ -1,6 +1,45 @@
 {
-	"title": "Todo App",
-	"change_language": "Change language",
-	"welcome_male": "¡Welcome {{user}}!",
-	"welcome_female": "¡Welcome {{user}}!"
+	"title": "Advanced i18next Todo App",
+	"subtitle": "Demonstrating React i18n Best Practices",
+	"change_language": "🌐 Switch Language",
+	"current_language": "Current: English",
+	"user": {
+		"profile": "User Profile",
+		"name_label": "Name",
+		"gender_label": "Gender",
+		"male": "Male",
+		"female": "Female"
+	},
+	"welcome": "Welcome back, {{name}}! 👨‍💻",
+	"welcome_male": "Welcome back, {{name}}! 👨‍💻",
+	"welcome_female": "Welcome back, {{name}}! 👩‍💻",
+	"user_messages_unread_one": "Hello <1>{{name}}</1>, you have {{count}} unread message. <6>Go to message</6>.",
+	"user_messages_unread_other": "Hello <1>{{name}}</1>, you have {{count}} unread messages.  <6>Go to messages</6>.",
+	"time": {
+		"now": "now",
+		"minutes_ago_one": "{{count}} minute ago",
+		"minutes_ago_other": "{{count}} minutes ago",
+		"hours_ago_one": "{{count}} hour ago",
+		"hours_ago_other": "{{count}} hours ago",
+		"days_ago_one": "{{count}} day ago",
+		"days_ago_other": "{{count}} days ago"
+	},
+	"actions": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"edit": "Edit",
+		"delete": "Delete",
+		"confirm": "Confirm",
+		"close": "Close"
+	},
+	"status": {
+		"loading": "Loading...",
+		"error": "Something went wrong",
+		"success": "Success!",
+		"no_data": "No data available"
+	}
 }
+
+
+
+

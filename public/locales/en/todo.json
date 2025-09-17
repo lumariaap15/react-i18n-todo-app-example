@@ -1,6 +1,41 @@
 {
-  "add": "Add todo",
-  "new_item": "New task",
+  "add": "➕ Add Todo",
+  "new_item": "New awesome task",
+  "placeholder": "What needs to be done?",
+  "empty_state": "No todos yet. Add one above! 🎯",
+  "completed_state": "All done! Great work! 🎉",
+  "items_zero": "No tasks",
   "items_one": "{{count}} task",
-  "items_other": "{{count}} tasks"
+  "items_other": "{{count}} tasks",
+  "completed_zero": "No completed tasks",
+  "completed_one": "{{count}} completed task",
+  "completed_other": "{{count}} completed tasks",
+  "priority": {
+    "high": "🔥 High Priority",
+    "medium": "⚡ Medium Priority",
+    "low": "📝 Low Priority"
+  },
+  "filters": {
+    "all": "All",
+    "active": "Active",
+    "completed": "Completed",
+    "by_priority": "By Priority"
+  },
+  "actions": {
+    "mark_complete": "Mark as complete",
+    "mark_incomplete": "Mark as incomplete",
+    "edit": "Edit todo",
+    "delete": "Delete todo",
+    "clear_completed": "Clear completed"
+  },
+  "stats": {
+    "productivity_today": "Today you've completed {{completed}} out of {{total}} tasks. {{percentage}}% productivity! 📊",
+    "streak": "🔥 {{count}} day streak!",
+    "streak_plural": "🔥 {{count}} days streak!"
+  },
+  "validation": {
+    "required": "Todo text is required",
+    "min_length": "Todo must be at least {{min}} characters",
+    "max_length": "Todo cannot exceed {{max}} characters"
+  }
 }
